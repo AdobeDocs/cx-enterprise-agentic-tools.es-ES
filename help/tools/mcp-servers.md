@@ -34,7 +34,7 @@ Los servidores MCP de Adobe siguen el estándar [Model Context Protocol](https:/
 >id="cx-enterprise-agentic-tools_mcp_servers_cx-enterprise"
 >title="Coworker"
 >abstract="Pregunte, analice y tome medidas en sus aplicaciones de CX Enterprise en un lenguaje sencillo, sin necesidad de configurar el servidor. Para aplicaciones individuales con su propio servidor MCP, conéctese directamente en su lugar."
->additional-url="https://experienceleague.adobe.com/es/docs/cx-enterprise-coworker/content/home" text="Documentación de compañeros"
+>additional-url="https://experienceleague.adobe.com/es/docs/cx-enterprise-coworker/content/home" text="Documentación sobre Coworker"
 
 ![Compañero que conecta una plataforma de IA a aplicaciones de CX Enterprise](../assets/mcp-sub-hero.gif)
 
